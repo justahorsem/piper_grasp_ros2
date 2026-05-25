@@ -1,0 +1,6 @@
+vision_worker:
+  ros__parameters:
+    worker_python_executable: "/home/justahorse/miniconda3/envs/sam3_grasp_piper/bin/python"
+    worker_script: "/home/justahorse/Document/robot_ros/grasp_ros/robot_grasp_ros2/src/perception/external_inference_worker.py"
+    worker_timeout_s: 300.0
+    worker_mode: "daemon"

@@ -1,0 +1,17 @@
+robot_executor:
+  ros__parameters:
+    robot_backend: "fake"
+    auto_enable: true
+    disconnect_after_run: false
+    poll_interval_s: 0.05
+    default_speed_percent: 40.0
+    default_gripper_open_mm: 70.0
+    default_gripper_close_effort_nm: 0.6
+    enable_pregrasp: false
+    pose_execution_mode: "direct"
+    pose_goal_hold_s: 0.8
+    named_pose_timeout_s: 30.0
+    plan_pose_timeout_s: 30.0
+    use_handoff_pose: true
+    handoff_pose: [200.0, 20.0, 300.0, 10.0, 120.0, 0.0]
+    home_pose: [57.0, 0.0, 215.0, 0.0, 85.0, 0.0]

@@ -1,0 +1,35 @@
+grasp_pipeline:
+  ros__parameters:
+    prompt: ""
+    execute: false
+    move_home_after: true
+    enable_pregrasp: false
+    show_pointcloud: false
+    precenter: false
+    confirm: false
+    pointcloud_filter_mode: "bilateral"
+    pointcloud_backend: "sdk"
+    depth_fusion_frames: 8
+    speed: 40
+    graspnet_checkpoint: "checkpoint.tar"
+    sam3_checkpoint: ""
+    hand_eye_config: "/home/justahorse/Document/robotarm_exp/hand_eye_calibrate/verify_config.yaml"
+    apply_npoint_tool_offset: true
+    npoint_tool_offset_file: "/home/justahorse/Document/robotarm_exp/output/compensation/npoint_tool_offset.json"
+    tool_contact_offset_scale: 0.5
+    table_z_m: -0.17
+    min_gripper_table_clearance_m: 0.03
+    grasp_z_offset_m: 0.050
+    workspace_x: [0.10, 1.20]
+    workspace_y: [-0.50, 0.50]
+    workspace_z: [-0.15, 0.60]
+    extra_cli_args: [""]
+    auto_start: false
+    observe_pose: [30.0, 0.0, 400.0, 0.0, 120.0, 0.0]
+    camera_capture_service: "/camera_server/capture"
+    vision_analyze_service: "/vision_worker/analyze"
+    robot_state_service: "/robot_executor/get_state"
+    robot_named_pose_service: "/robot_executor/execute_named_pose"
+    robot_execute_plan_service: "/robot_executor/execute_grasp_plan"
+    robot_stop_service: "/robot_executor/stop_robot"
+    artifact_root: ""
