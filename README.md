@@ -1,11 +1,11 @@
 # robot_grasp_ros2
 
-`robot_grasp_ros2` 是 `old/robot_grasp` 的 ROS2 迁移工作区。当前这台机器的可用运行形态不是 Docker，也不是 Humble + py310 overlay，而是：
+`robot_grasp_ros2` 是 `old/robot_grasp` 的 ROS2 迁移工作区。当前这台机器的可用运行形态：
 
 - ROS 2 Jazzy 节点运行在系统 Python
-- `SAM3 + GraspNet + Open3D + pyrealsense2` 运行在 `sam3_grasp_piper` conda 环境
+- SAM3 + GraspNet + Open3D + pyrealsense2 运行在 `sam3_grasp_piper` conda 环境
 - 重型感知和 D435 采集通过外部 worker 子进程桥接回 ROS
-- Piper 真机控制仍然走 `piper_ros`，不回退到旧抓取流程直接依赖 `piper_sdk`
+- Piper 真机控制仍然走 `piper_ros`
 
 当前主线已经明确：
 
